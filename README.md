@@ -1,2 +1,2 @@
-# Violent-Crime-and-Poverty-Study
-This is a study of the violent crime and poverty links across the world.
+# Homicide rates and inequality
+This is a short study on homicide rates across different countries and whether they are linked to inequality
