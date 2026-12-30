@@ -1,0 +1,160 @@
+entity,code,year,last_colonizer_grouped
+Afghanistan,AFG,2022,zzzz. Never colonized
+Algeria,DZA,2022,France
+Angola,AGO,2022,Portugal
+Antigua and Barbuda,ATG,2022,United Kingdom
+Argentina,ARG,2022,Spain
+Armenia,ARM,2022,zzzz. Never colonized
+Australia,AUS,2022,United Kingdom
+Azerbaijan,AZE,2022,zzzz. Never colonized
+Bahamas,BHS,2022,United Kingdom
+Bahrain,BHR,2022,United Kingdom
+Bangladesh,BGD,2022,United Kingdom
+Barbados,BRB,2022,United Kingdom
+Belgium,BEL,2022,zz. Colonizer
+Belize,BLZ,2022,United Kingdom
+Benin,BEN,2022,France
+Bhutan,BTN,2022,United Kingdom
+Bolivia,BOL,2022,Spain
+Botswana,BWA,2022,United Kingdom
+Brazil,BRA,2022,Portugal
+Brunei,BRN,2022,United Kingdom
+Burkina Faso,BFA,2022,France
+Burundi,BDI,2022,Belgium
+Cambodia,KHM,2022,France
+Cameroon,CMR,2022,France
+Canada,CAN,2022,United Kingdom
+Cape Verde,CPV,2022,Portugal
+Central African Republic,CAF,2022,France
+Chad,TCD,2022,France
+Chile,CHL,2022,Spain
+China,CHN,2022,zzzz. Never colonized
+Colombia,COL,2022,Spain
+Comoros,COM,2022,France
+Congo,COG,2022,France
+Costa Rica,CRI,2022,Spain
+Cote d'Ivoire,CIV,2022,France
+Cuba,CUB,2022,Spain
+Cyprus,CYP,2022,United Kingdom
+Democratic Republic of Congo,COD,2022,Belgium
+Djibouti,DJI,2022,France
+Dominica,DMA,2022,United Kingdom
+Dominican Republic,DOM,2022,Spain
+East Timor,TLS,2022,Portugal
+Ecuador,ECU,2022,Spain
+Egypt,EGY,2022,United Kingdom
+El Salvador,SLV,2022,Spain
+Equatorial Guinea,GNQ,2022,Spain
+Eritrea,ERI,2022,United Kingdom
+Eswatini,SWZ,2022,United Kingdom
+Ethiopia,ETH,2022,zzzz. Never colonized
+Fiji,FJI,2022,United Kingdom
+France,FRA,2022,zz. Colonizer
+Gabon,GAB,2022,France
+Gambia,GMB,2022,United Kingdom
+Georgia,GEO,2022,zzzz. Never colonized
+Germany,DEU,2022,zz. Colonizer
+Ghana,GHA,2022,United Kingdom
+Grenada,GRD,2022,United Kingdom
+Guatemala,GTM,2022,Spain
+Guinea,GIN,2022,France
+Guinea-Bissau,GNB,2022,Portugal
+Guyana,GUY,2022,United Kingdom
+Haiti,HTI,2022,France
+Honduras,HND,2022,Spain
+India,IND,2022,United Kingdom
+Indonesia,IDN,2022,Netherlands
+Iran,IRN,2022,zzzz. Never colonized
+Iraq,IRQ,2022,United Kingdom
+Israel,ISR,2022,United Kingdom
+Italy,ITA,2022,zz. Colonizer
+Jamaica,JAM,2022,United Kingdom
+Japan,JPN,2022,zzzz. Never colonized
+Jordan,JOR,2022,United Kingdom
+Kazakhstan,KAZ,2022,zzzz. Never colonized
+Kenya,KEN,2022,United Kingdom
+Kiribati,KIR,2022,United Kingdom
+Kuwait,KWT,2022,United Kingdom
+Kyrgyzstan,KGZ,2022,zzzz. Never colonized
+Laos,LAO,2022,France
+Lebanon,LBN,2022,France
+Lesotho,LSO,2022,United Kingdom
+Liberia,LBR,2022,zzzz. Never colonized
+Libya,LBY,2022,United Kingdom
+Madagascar,MDG,2022,France
+Malawi,MWI,2022,United Kingdom
+Malaysia,MYS,2022,United Kingdom
+Maldives,MDV,2022,United Kingdom
+Mali,MLI,2022,France
+Marshall Islands,MHL,2022,Germany
+Mauritania,MRT,2022,France
+Mauritius,MUS,2022,United Kingdom
+Mexico,MEX,2022,Spain
+Micronesia (country),FSM,2022,Spain
+Mongolia,MNG,2022,zzzz. Never colonized
+Morocco,MAR,2022,Spain
+Mozambique,MOZ,2022,Portugal
+Myanmar,MMR,2022,United Kingdom
+Namibia,NAM,2022,United Kingdom
+Nauru,NRU,2022,United Kingdom
+Nepal,NPL,2022,zzzz. Never colonized
+Netherlands,NLD,2022,zz. Colonizer
+New Zealand,NZL,2022,United Kingdom
+Nicaragua,NIC,2022,Spain
+Niger,NER,2022,France
+Nigeria,NGA,2022,United Kingdom
+North Korea,PRK,2022,zzzz. Never colonized
+Oman,OMN,2022,zzzz. Never colonized
+Pakistan,PAK,2022,United Kingdom
+Palau,PLW,2022,Germany
+Panama,PAN,2022,Spain
+Papua New Guinea,PNG,2022,United Kingdom
+Paraguay,PRY,2022,Spain
+Peru,PER,2022,Spain
+Philippines,PHL,2022,Spain
+Portugal,PRT,2022,zz. Colonizer
+Qatar,QAT,2022,United Kingdom
+Rwanda,RWA,2022,Belgium
+Saint Kitts and Nevis,KNA,2022,United Kingdom
+Saint Lucia,LCA,2022,United Kingdom
+Saint Vincent and the Grenadines,VCT,2022,United Kingdom
+Samoa,WSM,2022,United Kingdom
+Sao Tome and Principe,STP,2022,Portugal
+Saudi Arabia,SAU,2022,zzzz. Never colonized
+Senegal,SEN,2022,France
+Seychelles,SYC,2022,United Kingdom
+Sierra Leone,SLE,2022,United Kingdom
+Singapore,SGP,2022,United Kingdom
+Solomon Islands,SLB,2022,United Kingdom
+Somalia,SOM,2022,United Kingdom
+South Africa,ZAF,2022,United Kingdom
+South Korea,KOR,2022,zzzz. Never colonized
+South Sudan,SSD,2022,zzzz. Never colonized
+Spain,ESP,2022,zz. Colonizer
+Sri Lanka,LKA,2022,United Kingdom
+Sudan,SDN,2022,United Kingdom
+Suriname,SUR,2022,Netherlands
+Syria,SYR,2022,France
+Taiwan,TWN,2022,zzzz. Never colonized
+Tajikistan,TJK,2022,zzzz. Never colonized
+Tanzania,TZA,2022,United Kingdom
+Thailand,THA,2022,zzzz. Never colonized
+Togo,TGO,2022,France
+Tonga,TON,2022,United Kingdom
+Trinidad and Tobago,TTO,2022,United Kingdom
+Tunisia,TUN,2022,France
+Turkey,TUR,2022,zzzz. Never colonized
+Turkmenistan,TKM,2022,zzzz. Never colonized
+Tuvalu,TUV,2022,United Kingdom
+Uganda,UGA,2022,United Kingdom
+United Arab Emirates,ARE,2022,United Kingdom
+United Kingdom,GBR,2022,zz. Colonizer
+United States,USA,2022,United Kingdom
+Uruguay,URY,2022,Spain
+Uzbekistan,UZB,2022,zzzz. Never colonized
+Vanuatu,VUT,2022,z. Multiple colonizers
+Venezuela,VEN,2022,Spain
+Vietnam,VNM,2022,France
+Yemen,YEM,2022,United Kingdom
+Zambia,ZMB,2022,United Kingdom
+Zimbabwe,ZWE,2022,United Kingdom
